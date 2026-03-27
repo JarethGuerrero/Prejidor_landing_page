@@ -1,0 +1,129 @@
+{
+    "Header": {
+
+        "title": "PRIJEDOR",
+        "paragraph": "una empresa mexicana comprometida en desarrollar energía limpia y renovable."
+
+    },
+    "About": {
+        "paragraph": "Generamos energía eléctrica a partir de fuentes renovables como la eólica, geotérmica y solar, complementado con experiencia en construcción general y especialidades como obra electromecánica, movimiento de tierras, diseño arquitectónico, sistemas eléctricos e hidrosanitarios, entre otros. También ofrecemos mantenimientos preventivos y correctivos para subestaciones, plantas de emergencia, edificios inteligentes, corporativos y hospitales.",
+        "Why": [
+            "Energía limpia: Generamos electricidad a partir de fuentes renovables como eólica, solar y geotérmica.",
+            "Compromiso ambiental: Fomentamos la sustentabilidad y el cuidado del medio ambiente.",
+            "Calidad garantizada: Uso de tecnología avanzada y materiales de alta calidad."
+        ],
+        "Why2": [
+            "Experiencia comprobada: Más de 300 proyectos de gran envergadura realizados en México.",
+            "Servicios integrales: Desde asesorías y trámites hasta construcción, operación y mantenimiento.",
+            "Atención inmediata: Soluciones rápidas y orientadas a las necesidades del cliente."
+        ]
+    },
+    "Services": [{
+            "icon": "fa fa-pie-chart",
+            "name": "Infraestructura",
+            "text": "Ofrecemos soluciones completas en obras electromecánicas, desde la construcción de instalaciones eléctricas, hasta la implementación de sistemas para la reducción de pérdidas de energía."
+        },
+        {
+            "icon": "fa fa-wordpress",
+            "name": "Proyectos de Energía Renovable",
+            "text": "Nos especializamos en el montaje de transformadores, módulos y subestaciones de potencia, así como en la obra electromecánica para parques fotovoltaicos."
+        },
+        {
+            "icon": "fa fa-cart-arrow-down",
+            "name": "Mantenimientos",
+            "text": "Predictivo, Preventivo Y Correctivo: Subestaciones, Transformadores e Interruptores de Transferencia. asegurando un óptimo rendimiento y prolongando la vida útil de las instalaciones eléctricas."
+        },
+        {
+            "icon": "fa fa-language",
+            "name": "Emergencias",
+            "text": "Brindamos atención de emergencias las 24 horas, ofreciendo soluciones rápidas y eficaces para cualquier imprevisto relacionado con sistemas eléctricos, garantizando la continuidad y seguridad de las operaciones."
+        },
+        {
+            "icon": "fa fa-plane",
+            "name": "Gran Cobertura",
+            "text": "Contamos con cobertura nacional, lo que nos permite desarrollar proyectos en cualquier parte de México. Nuestra capacidad para adaptarnos a diferentes regiones nos asegura ofrecer soluciones de alta calidad."
+        },
+        {
+            "icon": "fa fa-cloud-download",
+            "name": "Reparaciones",
+            "text": "Ofrecemos servicios de reparación de puntos calientes y reparaciones en subestaciones de parques fotovoltaicos, garantizando la restauración eficiente y segura de los sistemas eléctricos."
+        }
+
+
+    ],
+    "Testimonials": [{
+            "img": "img/testimonials/01.png",
+            "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+            "name": "Comisión Federal de Electricidad"
+        },
+        {
+            "img": "img/testimonials/02.jpg",
+            "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+            "name": "Prodiel México"
+        },
+        {
+            "img": "img/testimonials/03.jpg",
+            "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+            "name": "Troy T&D"
+        },
+        {
+            "img": "img/testimonials/04.jpg",
+            "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+            "name": "Gobierno de la Ciudad de México"
+        },
+        {
+            "img": "img/testimonials/05.png",
+            "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+            "name": "Atizapán de Zaragoza"
+        }
+    ],
+    "Team": [{
+            "img": "img/team/01.jpg",
+            "name": "John Doe",
+            "job": "Director"
+        },
+        {
+            "img": "img/team/02.jpg",
+            "name": "Mike Doe",
+            "job": "Senior Designer"
+        }, {
+            "img": "img/team/03.jpg",
+            "name": "Jane Doe",
+            "job": "Senior Designer"
+        },
+        {
+            "img": "img/team/04.jpg",
+            "name": "Karen Doe",
+            "job": "Project Manager"
+        }
+    ],
+    "Contact": {
+        "address": "Av. Cuauhtémoc ext 1486 int 601ª Col. SANTA Cruz Atoyac Benito Juarez CP. 03310",
+        "phone": "5521973387",
+        "email": "info@company.com",
+        "facebook": "https://x.com/?lang=es&mx=2",
+        "twitter": "twitter.com",
+        "youtube": "youtube.com"
+    },
+    "Features": [{
+            "icon": "fa fa-comments-o",
+            "title": "Energia Renovable",
+            "text": "Especializados en la generación de electricidad a partir de fuentes limpias como la solar, eólica y geotérmica"
+        },
+        {
+            "icon": "fa fa-bullhorn",
+            "title": "Atención Personalizada",
+            "text": "Ofrecemos soluciones rápidas y adaptadas a las necesidades específicas de cada cliente, asegurando una atención eficiente en todo momento."
+        },
+        {
+            "icon": "fa fa-group",
+            "title": "Soluciones Avanzadas",
+            "text": "Uso de tecnología de punta para asegurar la eficiencia y sustentabilidad en todos nuestros proyectos."
+        },
+        {
+            "icon": "fa fa-magic",
+            "title": "Equipo Profesional",
+            "text": "Contamos con personal altamente especializado para garantizar la correcta ejecución de proyectos de gran envergadura."
+        }
+    ]
+}
